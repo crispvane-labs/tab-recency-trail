@@ -10,12 +10,13 @@ if [ -z "$REPO_ROOT" ]; then
 fi
 
 CONTRIBUTOR_NAME="${GIT_CONTRIBUTOR_NAME:-Crispvane Labs Contributors}"
-NOREPLY_EMAIL="${GITHUB_NOREPLY_EMAIL:-contributors@users.noreply.github.com}"
+NOREPLY_DOMAIN="users.noreply.github.com"
+NOREPLY_EMAIL="${GITHUB_NOREPLY_EMAIL:-contributors@${NOREPLY_DOMAIN}}"
 
 case "$NOREPLY_EMAIL" in
-  *@users.noreply.github.com) ;;
+  *@"$NOREPLY_DOMAIN") ;;
   *)
-    printf '[setup ERROR] GITHUB_NOREPLY_EMAIL ("%s") must end with "@users.noreply.github.com".\n' "$NOREPLY_EMAIL" >&2
+    printf '[setup ERROR] GITHUB_NOREPLY_EMAIL ("%s") must end with "@%s".\n' "$NOREPLY_EMAIL" "$NOREPLY_DOMAIN" >&2
     exit 1
     ;;
 esac
