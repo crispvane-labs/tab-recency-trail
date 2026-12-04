@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CyanCue</title>
+  <link rel="stylesheet" href="popup.css" />
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="header-row">
+      <h1>CyanCue</h1>
+      <span id="context-pill" class="context-pill">Browser</span>
+    </div>
+
+    <section class="controls" aria-label="Activation controls">
+      <div class="control-row">
+        <div class="control-meta">
+          <label for="toggle-normal">Chrome Browser</label>
+          <span id="status-normal" class="status">Active</span>
+        </div>
+        <input id="toggle-normal" type="checkbox" role="switch" checked />
+      </div>
+
+      <div class="control-row">
+        <div class="control-meta">
+          <label for="toggle-incognito">Incognito Mode</label>
+          <span id="status-incognito" class="status">Active</span>
+        </div>
+        <input id="toggle-incognito" type="checkbox" role="switch" checked />
+      </div>
+
+      <div id="incognito-notice" class="notice" hidden>
+        <p>Enable "Allow in Incognito" in Chrome extension settings to use in Incognito windows.</p>
+        <button id="open-settings-btn" type="button" class="settings-btn">Open Extension Settings</button>
+      </div>
+    </section>
+
+    <div class="legend">
+      <div class="item">
+        <span class="dot cyan" aria-hidden="true"></span>
+        <span><strong>Previous Tab</strong> (last accessed)</span>
+      </div>
+    </div>
+
+    <div class="hint">
+      Press <code>Alt+Q</code> (or <code>Option+Q</code> on Mac) to jump straight back to your previous tab.
+    </div>
+
+    <div class="privacy">
+      100% local: only on/off settings are saved locally; tab order stays in session memory and no browsing data is collected or sent.
+    </div>
+  </main>
+</body>
+</html>
