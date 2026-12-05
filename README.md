@@ -29,6 +29,13 @@ To the maximum extent permitted by applicable law, **CyanCue** is provided on an
 
 Google Chrome is a trademark of Google LLC. **CyanCue** is an independent extension and is not affiliated with or endorsed by Google.
 
+## Project Policies
+
+- [PRIVACY.md](PRIVACY.md) — Zero-PII privacy policy, including Australian APP 1.7–1.9 automated decision-making disclosure.
+- [SECURITY.md](SECURITY.md) — Private vulnerability reporting and EU CRA-aligned response timelines.
+- [TRADEMARK_NOTICE.md](TRADEMARK_NOTICE.md) — The CyanCue name, icons, and store assets are not licensed for redistribution of forks.
+- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [sbom.cdx.json](sbom.cdx.json) — Zero runtime dependencies; CycloneDX 1.5 SBOM of shipped files (regenerate with `python3 scripts/generate_sbom.py`).
+
 ## License
 
-Licensed under the [Apache License, Version 2.0](LICENSE) — Copyright 2026 Crispvane Labs Contributors.
+Licensed under the [Apache License, Version 2.0](LICENSE) — Copyright 2026 Crispvane Labs Contributors. The license covers source code only; see [TRADEMARK_NOTICE.md](TRADEMARK_NOTICE.md) for brand assets.
