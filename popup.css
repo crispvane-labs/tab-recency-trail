@@ -86,8 +86,8 @@ input[type="checkbox"][role="switch"] {
   appearance: none;
   -webkit-appearance: none;
   position: relative;
-  width: 36px;
-  height: 20px;
+  width: 44px;
+  height: 24px;
   border-radius: 999px;
   background: #475569;
   cursor: pointer;
@@ -100,8 +100,8 @@ input[type="checkbox"][role="switch"]::after {
   position: absolute;
   top: 2px;
   left: 2px;
-  width: 16px;
-  height: 16px;
+  width: 20px;
+  height: 20px;
   border-radius: 50%;
   background: #ffffff;
   transition: transform 0.15s ease;
@@ -112,7 +112,7 @@ input[type="checkbox"][role="switch"]:checked {
 }
 
 input[type="checkbox"][role="switch"]:checked::after {
-  transform: translateX(16px);
+  transform: translateX(20px);
 }
 
 input[type="checkbox"][role="switch"]:disabled {
@@ -121,7 +121,8 @@ input[type="checkbox"][role="switch"]:disabled {
 }
 
 input[type="checkbox"][role="switch"]:focus-visible,
-.settings-btn:focus-visible {
+.settings-btn:focus-visible,
+.dev-footer a:focus-visible {
   outline: 2px solid #38bdf8;
   outline-offset: 2px;
 }
@@ -199,4 +200,24 @@ code {
   padding: 1px 5px;
   border-radius: 4px;
   color: #f8fafc;
+}
+
+.dev-footer {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #1e293b;
+  font-size: 11px;
+  color: #cbd5e1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.dev-footer a {
+  color: #7dd3fc;
+  text-decoration: underline;
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
 }
