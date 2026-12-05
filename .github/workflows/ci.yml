@@ -1,0 +1,34 @@
+name: Extension CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: JS Syntax, MV3 Manifest & PNG Icon Audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check background.js
+          node --check popup.js
+
+      - name: Run MV3 manifest, PNG icon, and DOM-sink compliance audit
+        run: python3 -B scripts/audit_extension.py
