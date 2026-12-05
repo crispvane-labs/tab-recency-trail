@@ -4,13 +4,15 @@ Thumbs.db
 .idea/
 .vscode/
 
-# Environment files and local secrets
+# Environment files, local secrets, and untracked store attribution
 .env
 .env.*
 *.pem
 *.key
 *secret*
 *credentials*
+store-attribution.local.json
+store-attribution*.local.json
 
 # Python / Node environments, test caches, and dependencies
 .venv/
