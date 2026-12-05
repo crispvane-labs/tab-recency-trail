@@ -8,6 +8,7 @@ CyanCue ships with **zero third-party runtime dependencies**. The extension uses
 | :--- | :--- | :--- |
 | `actions/checkout` (pinned commit SHA) | GitHub Actions checkout in CI | MIT |
 | `actions/attest-build-provenance` (pinned commit SHA) | SLSA build provenance attestation in CI | MIT |
+| `actions/upload-artifact` (pinned commit SHA) | Upload release zip, checksum, and SBOM as CI artifacts | MIT |
 | Python 3 standard library | `scripts/audit_extension.py`, `scripts/generate_sbom.py` | PSF-2.0 |
 | Node.js (`node --check`) | JavaScript syntax check in CI | MIT |
 
