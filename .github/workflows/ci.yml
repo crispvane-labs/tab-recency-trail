@@ -25,10 +25,11 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Check JavaScript syntax
+      - name: Check JavaScript syntax and run unit tests
         run: |
           node --check background.js
           node --check popup.js
+          node --test tests/extension.test.mjs
 
       - name: Run MV3 manifest, PNG icon, and DOM-sink compliance audit
         run: python3 -B scripts/audit_extension.py

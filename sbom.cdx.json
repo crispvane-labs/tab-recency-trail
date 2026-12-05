@@ -1,14 +1,14 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:f05439bc-24f5-55f7-a956-7e72edae1636",
+  "serialNumber": "urn:uuid:d2a42faa-ec17-5008-a196-e066e4c21fe1",
   "version": 1,
   "metadata": {
     "component": {
       "type": "application",
-      "bom-ref": "pkg:generic/cyancue@0.1.0",
+      "bom-ref": "pkg:generic/cyancue@0.1.1",
       "name": "CyanCue",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Visually marks your previously accessed tab with a dynamic cyan dot and ring on the tab favicon.",
       "licenses": [
         {
@@ -36,7 +36,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "bdffb848a3227b6c1078ad2dc189f969cb18e74b84eb72ffa999cc42da816d08"
+          "content": "3965b8ab8dd3c0a0f4d7596933a24ae293f60d93d077d3077ecabe50d4ac5171"
         }
       ]
     },
@@ -58,7 +58,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b603bdf659171368bce2cf3c27b742dfb510f779a359fda72bd1501a1aec1b79"
+          "content": "9fb8f5b380bd46024f29617bcd6c547bbe3eb810b8143aafca321239220b3eb9"
         }
       ]
     },
@@ -69,7 +69,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "e0ff77148cf8fef3b1d338c9d31a5e9be10f4e901da3c2b35c304b2f93ed7bed"
+          "content": "2b3ea2303d8491d759626090ef382c55a9fe08d57f7df93c5fdbb95b820b135b"
         }
       ]
     },
@@ -142,7 +142,7 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:generic/cyancue@0.1.0",
+      "ref": "pkg:generic/cyancue@0.1.1",
       "dependsOn": []
     }
   ]
