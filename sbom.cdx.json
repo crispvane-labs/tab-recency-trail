@@ -1,0 +1,149 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:f05439bc-24f5-55f7-a956-7e72edae1636",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:generic/cyancue@0.1.0",
+      "name": "CyanCue",
+      "version": "0.1.0",
+      "description": "Visually marks your previously accessed tab with a dynamic cyan dot and ring on the tab favicon.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "supplier": {
+        "name": "Crispvane Labs Contributors"
+      },
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/crispvane-labs/tab-recency-trail"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "file",
+      "bom-ref": "file:manifest.json",
+      "name": "manifest.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bdffb848a3227b6c1078ad2dc189f969cb18e74b84eb72ffa999cc42da816d08"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:background.js",
+      "name": "background.js",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6e2e20e50a41871968c3cad3f19a573ffc811c358c4d2cbede5afdbdf01fc760"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:popup.html",
+      "name": "popup.html",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b603bdf659171368bce2cf3c27b742dfb510f779a359fda72bd1501a1aec1b79"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:popup.css",
+      "name": "popup.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e0ff77148cf8fef3b1d338c9d31a5e9be10f4e901da3c2b35c304b2f93ed7bed"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:popup.js",
+      "name": "popup.js",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fd75ea36bea5c44671395c3528bc506f6d308c3dc74e434aa5113462cce2eee5"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:LICENSE",
+      "name": "LICENSE",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5a4c88a034dcba319a46410bef7c664fd17a80676b315b775772ba9e2ab31c1a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:icons/icon16.png",
+      "name": "icons/icon16.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9aec44311ddc44c2a31a011b93a2790560f2196f6d6432c584bf9add68b00194"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:icons/icon32.png",
+      "name": "icons/icon32.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ae7d46dacdb1d2f466f400bb52f82b51b3e73fe125a4de89345224ab769ceb86"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:icons/icon48.png",
+      "name": "icons/icon48.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "341399b8ae7e82f10127267819a7cea536314214055dc100a717e67797de29fe"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:icons/icon128.png",
+      "name": "icons/icon128.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e6aba114bd41c41d79bd6dd944277209de4e3e4bd7615f4a81fd4054db6858d5"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:generic/cyancue@0.1.0",
+      "dependsOn": []
+    }
+  ]
+}
