@@ -9,9 +9,9 @@ if [ -z "$REPO_ROOT" ]; then
   exit 1
 fi
 
-CONTRIBUTOR_NAME="${GIT_CONTRIBUTOR_NAME:-Crispvane Labs Contributors}"
+CONTRIBUTOR_NAME="${GIT_CONTRIBUTOR_NAME:-crispvane-labs-bot[bot]}"
 NOREPLY_DOMAIN="users.noreply.github.com"
-NOREPLY_EMAIL="${GITHUB_NOREPLY_EMAIL:-contributors@${NOREPLY_DOMAIN}}"
+NOREPLY_EMAIL="${GITHUB_NOREPLY_EMAIL:-365717434+crispvane-labs-bot[bot]@${NOREPLY_DOMAIN}}"
 
 case "$NOREPLY_EMAIL" in
   *@"$NOREPLY_DOMAIN") ;;
