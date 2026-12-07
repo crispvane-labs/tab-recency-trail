@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "CyanCue",
+  "version": "0.1.1",
+  "description": "Visually marks your previously accessed tab with a dynamic cyan dot and ring on the tab favicon.",
+  "incognito": "spanning",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "action": {
+    "default_title": "CyanCue",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "toggle-previous-tab": {
+      "suggested_key": {
+        "default": "Alt+Q",
+        "mac": "Alt+Q"
+      },
+      "description": "Switch immediately to the previously accessed tab"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{7e8c9f2a-4b1d-4e3a-9c5e-2f6a8b0d1e3c}",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

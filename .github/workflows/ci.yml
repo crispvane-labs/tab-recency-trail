@@ -29,10 +29,14 @@ jobs:
         run: |
           node --check background.js
           node --check popup.js
-          node --test tests/extension.test.mjs
+          node --check firefox/background.js
+          node --check firefox/popup.js
+          node --test tests/extension.test.mjs tests/firefox-extension.test.mjs
 
       - name: Run MV3 manifest, PNG icon, and DOM-sink compliance audit
-        run: python3 -B scripts/audit_extension.py
+        run: |
+          python3 -B scripts/audit_extension.py
+          python3 -B scripts/build_firefox_amo.py
 
       - name: Verify CycloneDX SBOM is up to date
         run: python3 -B scripts/generate_sbom.py --check
