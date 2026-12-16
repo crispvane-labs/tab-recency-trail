@@ -35,3 +35,8 @@ CyanCue complies with the Chrome Web Store User Data Policy, including the Limit
 ## 7. Contact & Updates
 
 For privacy questions, open an issue in this repository (do not post personal information), or use the support channel on the official Chrome Web Store listing. Security issues should be reported privately as described in [SECURITY.md](SECURITY.md). Material changes will be published here with an updated Effective Date.
+
+## Official Website & Legal Documentation
+
+- **Official Website:** [https://www.crispvanelabs.com/](https://www.crispvanelabs.com/)
+- **Privacy Policy:** [https://www.crispvanelabs.com/cyancue-privacy](https://www.crispvanelabs.com/cyancue-privacy)

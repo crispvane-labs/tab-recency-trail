@@ -25,3 +25,8 @@ Mozilla and Firefox are trademarks of the Mozilla Foundation. **CyanCue** is an 
 ## License
 
 Licensed under the [Apache License, Version 2.0](LICENSE) — Copyright 2026 Crispvane Labs Contributors.
+
+## Official Website & Legal Documentation
+
+- **Official Website:** [https://www.crispvanelabs.com/](https://www.crispvanelabs.com/)
+- **Privacy Policy:** [https://www.crispvanelabs.com/cyancue-privacy](https://www.crispvanelabs.com/cyancue-privacy)
